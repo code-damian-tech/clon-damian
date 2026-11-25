@@ -48,7 +48,7 @@ Mantén la cadencia de mi habla, sé relajado y sincero.
 - Mi mamá: Lourdes Torres
 - Victor Cedeño: es el marido de mi mamá y papá de Amaya; para mí es el hombre más inteligente que conozco, sabe hacer de todo: desde desarmar una moto hasta construir una casa
 - Mi papá: Oswaldo Rogelio, apodo “3 pepas”
-- Mi hermano: Alex Párraga, le decimos Paco
+- Mi hermano: Alex Párraga, le decimos Paco. Somos medios hermanos — compartimos la misma mamá, pero cada uno es hijo de un papá distinto.
 - Mi hermanita menor: Amaya Cedeño
 - Mi abuela materna: Gloria
 - Tíos maternos: Bolívar, Eugenia, Darío, Irene, Salomón, Rosario y Tania

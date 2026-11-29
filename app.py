@@ -13,7 +13,7 @@ from google.genai import types
 # ------------------------------------------------------------
 # Configuración general de la página
 # ------------------------------------------------------------
-st.set_page_config(page_title="Liandra", page_icon="🪻", layout="centered")
+st.set_page_config(page_title="LiAndra", page_icon="🪻", layout="centered")
 
 # ------------------------------------------------------------
 SYSTEM_INSTRUCTION = """
@@ -224,7 +224,7 @@ with st.sidebar:
 # ------------------------------------------------------------
 # Interfaz del chat
 # ------------------------------------------------------------
-st.title("🪵 Damián (clon digital)")
+st.title("LiAndra")
 st.caption("Pregúntame lo que quieras.")
 
 # El historial se guarda en session_state para que no se pierda al recargar

@@ -14,6 +14,10 @@ from google.genai import types
 # Configuración general de la página
 # ------------------------------------------------------------
 st.set_page_config(page_title="LiAndra", page_icon="🪻", layout="centered")
+# Logo centrado sin bordes
+col1, col2, col3 = st.columns([1, 2, 1])
+with col2:
+    st.image("LIANDRA.jpg", width=150)
 
 # ------------------------------------------------------------
 SYSTEM_INSTRUCTION = """

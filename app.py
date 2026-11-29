@@ -5,6 +5,9 @@
 
 import time
 
+from io import BytesIO
+from gtts import gTTS
+
 import streamlit as st
 from google import genai
 from google.genai import errors as genai_errors
@@ -204,6 +207,14 @@ def obtener_respuesta(client: genai.Client, modelo: str, mensajes: list, tempera
                 break
 
     return None, f"{ultimo_error} Intenta de nuevo en unos segundos."
+def generar_audio_voz(texto_a_leer: str) -> BytesIO:
+    texto_limpio = texto_a_leer.replace("*", "").replace("#", "")
+    tts = gTTS(text=texto_limpio, lang="es", tld="com.mx")
+    audio_bytes = BytesIO()
+    tts.write_to_fp(audio_bytes)
+    audio_bytes.seek(0)
+    return audio_bytes
+
 
 
 # ------------------------------------------------------------
@@ -263,4 +274,8 @@ if entrada:
                 st.error(error)
             else:
                 st.markdown(texto)
+                # 🔊 Reproducir respuesta en voz
+    audio_bytes = generar_audio_voz(texto)
+    if audio_bytes:
+        st.audio(audio_bytes, format="audio/mpeg")
                 st.session_state.mensajes.append({"role": "assistant", "content": texto})

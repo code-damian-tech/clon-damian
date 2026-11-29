@@ -127,7 +127,7 @@ if pregunta := st.chat_input("Escribe aquí..."):
             try:
                 client = genai.Client(api_key=st.secrets.get("GOOGLE_API_KEY", "TU_CLAVE_AQUI"))
                 respuesta = client.models.generate_content(
-                    model="gemini-2.0-flash",
+                    model="gemini-3.1-flash",
                     contents=[pregunta],
                     config=types.GenerateContentConfig(
                         system_instruction=SYSTEM_INSTRUCTION,

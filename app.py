@@ -275,7 +275,7 @@ if entrada:
             else:
                 st.markdown(texto)
                 # 🔊 Reproducir respuesta en voz
-    audio_bytes = generar_audio_voz(texto)
-    if audio_bytes:
-        st.audio(audio_bytes, format="audio/mpeg")
+                audio_bytes = generar_audio_voz(texto)
+                if audio_bytes:
+                st.audio(audio_bytes, format="audio/mpeg")
                 st.session_state.mensajes.append({"role": "assistant", "content": texto})

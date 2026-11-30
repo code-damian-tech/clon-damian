@@ -15,10 +15,10 @@ from google.genai import types
 # Pantalla de bienvenida
 if "iniciado" not in st.session_state:
     st.markdown("""
-    <div style='text-align: center; padding: 30px;'>
-        <h1 style='color: #6A5ACD;'>🌸 Liandra</h1>
-        <p style='font-size: 18px; font-style: italic;'>Un pedazo de mí, disponible siempre.</p>
-        <p style='color: gray;'>Creado por Damián Paredes</p>
+    <div style='text-align: center; padding: 40px 20px;'>
+        <h1 style='color: #6A5ACD; font-size: 48px; font-weight: bold; margin-bottom: 5px;'>🌸 Liandra</h1>
+        <p style='font-size: 18px; font-style: italic; color: #6B7280; margin-bottom: 15px;'>Un pedazo de mí, disponible siempre.</p>
+        <p style='color: #888; font-size: 14px;'>Creado por Damián Paredes</p>
     </div>
     """, unsafe_allow_html=True)
     

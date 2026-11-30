@@ -54,16 +54,7 @@ with st.sidebar:
         </p>
     """, unsafe_allow_html=True)
     
-    # 🎛️ Controles
-    st.markdown("### ⚙️ Controles")
-    activar_audio = st.checkbox("🔊 Escuchar respuestas en voz")
-    
-    if st.button("🗑️ Nueva conversación", use_container_width=True):
-        st.session_state.mensajes = []
-        st.rerun()
-    
-    st.divider()
-    
+  
     # ℹ️ Información
     st.markdown("""
     <div style='text-align: center; font-size: 12px; color: #9CA3AF; padding-top: 10px;'>

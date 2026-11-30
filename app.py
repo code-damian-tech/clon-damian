@@ -27,6 +27,23 @@ if "iniciado" not in st.session_state:
         st.rerun()
     
     st.stop()
+    # Barra lateral
+with st.sidebar:
+    st.image("LIANDRA.jpg", width=100)
+    st.title("🌸 Liandra")
+    st.markdown("Un pedazo de mí, disponible siempre.")
+    st.divider()
+    
+    # Control de audio
+    activar_audio = st.checkbox("🔊 Escuchar respuestas en voz")
+    
+    # Botón para nueva conversación
+    if st.button("🗑️ Nueva conversación"):
+        st.session_state.mensajes = []
+        st.rerun()
+    
+    st.divider()
+    st.markdown("<small>Versión 1.0<br>Creado por Damián Paredes</small>", unsafe_allow_html=True)
 
 # ------------------------------------------------------------
 # Configuración general de la página

@@ -27,23 +27,35 @@ if "iniciado" not in st.session_state:
         st.rerun()
     
     st.stop()
-    # Barra lateral
+    # Barra lateral — Estilo mejorado
 with st.sidebar:
-    st.image("LIANDRA.jpg", width=100)
-    st.title("🌸 Liandra")
-    st.markdown("Un pedazo de mí, disponible siempre.")
+    st.markdown("""
+    <div style='text-align: center; padding: 15px 5px;'>
+        <img src="https://raw.githubusercontent.com/TU-USUARIO/TU-REPOSITORIO/main/LIANDRA.jpg" style="border-radius: 50%; width: 100px; height: 100px; object-fit: cover;">
+        <h2 style='margin-top: 15px; color: #6A5ACD;'>Liandra</h2>
+        <p style='font-style: italic; color: #6B7280; font-size: 14px;'>Un pedazo de mí, disponible siempre.</p>
+    </div>
+    """, unsafe_allow_html=True)
+    
     st.divider()
     
-    # Control de audio
+    # 🎛️ Controles
+    st.markdown("### ⚙️ Controles")
     activar_audio = st.checkbox("🔊 Escuchar respuestas en voz")
     
-    # Botón para nueva conversación
-    if st.button("🗑️ Nueva conversación"):
+    if st.button("🗑️ Nueva conversación", use_container_width=True):
         st.session_state.mensajes = []
         st.rerun()
     
     st.divider()
-    st.markdown("<small>Versión 1.0<br>Creado por Damián Paredes</small>", unsafe_allow_html=True)
+    
+    # ℹ️ Información
+    st.markdown("""
+    <div style='text-align: center; font-size: 12px; color: #9CA3AF; padding-top: 10px;'>
+        <p><strong>Versión 1.0</strong></p>
+        <p>Creado por Damián Paredes</p>
+    </div>
+    """, unsafe_allow_html=True)
 
 # ------------------------------------------------------------
 # Configuración general de la página

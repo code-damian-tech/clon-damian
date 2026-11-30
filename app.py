@@ -27,17 +27,32 @@ if "iniciado" not in st.session_state:
         st.rerun()
     
     st.stop()
-    # Barra lateral — Estilo mejorado
+   # Barra lateral
 with st.sidebar:
+    st.markdown("<div style='text-align: center;'>", unsafe_allow_html=True)
+    st.image("LIANDRA.jpg", width=110)
     st.markdown("""
-    <div style='text-align: center; padding: 15px 5px;'>
-        <img src="https://raw.githubusercontent.com/TU-USUARIO/TU-REPOSITORIO/main/LIANDRA.jpg" style="border-radius: 50%; width: 100px; height: 100px; object-fit: cover;">
-        <h2 style='margin-top: 15px; color: #6A5ACD;'>Liandra</h2>
-        <p style='font-style: italic; color: #6B7280; font-size: 14px;'>Un pedazo de mí, disponible siempre.</p>
-    </div>
+        <h2 style='color: #6A5ACD; margin-top: 10px;'>🌸 Liandra</h2>
+        <p style='font-style: italic; color: #666;'>Un pedazo de mí, disponible siempre.</p>
+        </div>
     """, unsafe_allow_html=True)
     
     st.divider()
+    
+    activar_audio = st.checkbox("🔊 Escuchar respuestas en voz")
+    
+    if st.button("🗑️ Nueva conversación", use_container_width=True):
+        st.session_state.mensajes = []
+        st.rerun()
+    
+    st.divider()
+    
+    st.markdown("""
+        <p style='text-align: center; font-size: 12px; color: #888;'>
+            Versión 1.0<br>
+            <strong>Creado por Damián Paredes</strong>
+        </p>
+    """, unsafe_allow_html=True)
     
     # 🎛️ Controles
     st.markdown("### ⚙️ Controles")

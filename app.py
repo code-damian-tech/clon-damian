@@ -12,6 +12,21 @@ import streamlit as st
 from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
+# Pantalla de bienvenida
+if "iniciado" not in st.session_state:
+    st.markdown("""
+    <div style='text-align: center; padding: 30px;'>
+        <h1 style='color: #6A5ACD;'>🌸 Liandra</h1>
+        <p style='font-size: 18px; font-style: italic;'>Un pedazo de mí, disponible siempre.</p>
+        <p style='color: gray;'>Creado por Damián Paredes</p>
+    </div>
+    """, unsafe_allow_html=True)
+    
+    if st.button("🌸 Comenzar conversación"):
+        st.session_state.iniciado = True
+        st.rerun()
+    
+    st.stop()
 
 # ------------------------------------------------------------
 # Configuración general de la página
